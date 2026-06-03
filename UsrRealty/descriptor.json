@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "0b87092b-46dd-44eb-9063-6aff1b1217f0",
+    "Name": "UsrRealty",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrRealty.csproj",
+    "DependsOn": []
+  }
+}
